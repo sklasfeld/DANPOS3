@@ -1,5 +1,3 @@
-# NOTE: Active maintanance will be continued on [here](https://github.com/boenc28-cmyk/DANPOS)
-
 # DANPOS3
 
 For questions on this code, please feel free to checkout the DANPOS project forum at: 
